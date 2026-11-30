@@ -1,8 +1,12 @@
 ;;; emux.el --- Emacs as the multiplexer: persistent terminal sessions  -*- lexical-binding: t; -*-
 
+;; Copyright (C) 2026  Magi Feeney
+
+;; Author: Magi Feeney <matrixfeeney@gmail.com>
 ;; Version: 0.2.1
 ;; Package-Requires: ((emacs "28.1"))
 ;; Keywords: terminals, processes, convenience
+;; URL: https://github.com/MagiFeeney/emux
 
 ;; This file is not part of GNU Emacs.  License: GPL-3.0-or-later.
 
