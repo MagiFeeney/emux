@@ -16,7 +16,7 @@ Emux is a persistent session manager built into Emacs that uses tmux. Tmux keeps
 
 | Key                | Action                                                         |
 |--------------------|----------------------------------------------------------------|
-| `C-c e r`          |  open a session from this host here; several → pick (RET = last used) (`C-u`: choose from every host)                |
+| `C-c e r`          | open a session from host here (`C-u`: choose from every host)  |
 | `C-c e c`          | new session in this directory (`C-u`: name it)                 |
 | `C-c e x`          | run a command in a new session                                 |
 | `C-c e s`          | switch to any session on any host; a new name creates one      |
