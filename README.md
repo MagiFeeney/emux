@@ -8,7 +8,7 @@ Emux is a persistent session manager built into Emacs that uses tmux. Tmux keeps
 (use-package emux
   :ensure t
   :vc (:url "https://github.com/MagiFeeney/emux/" :rev :newest)
-  :commands (emux-restore emux-new emux-run emux-switch emux-list)
+  :commands (emux-restore emux-new emux-run emux-switch emux-list emux-scrollback emux-rename emux-detach emux-kill)
   :bind-keymap ("C-c e" . emux-command-map))
 ```
 
